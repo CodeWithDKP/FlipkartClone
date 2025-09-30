@@ -1,4 +1,4 @@
-import Minutes from '../assets/category/Minutes.webp';
+import Minutes from '../assets/category/minutes.webp';
 import TVs from '../assets/category/TV&Appliances.webp';
 import Electronics from '../assets/category/Electronics.webp';
 import Fashion from '../assets/category/Fashion.webp';
